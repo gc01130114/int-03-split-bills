@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/api/client.ts","./src/components/alert.tsx","./src/context/authcontext.tsx","./src/pages/groupdetailpage.tsx","./src/pages/groupspage.tsx","./src/pages/loginpage.tsx","./src/utils/currency.ts"],"version":"5.9.3"}
